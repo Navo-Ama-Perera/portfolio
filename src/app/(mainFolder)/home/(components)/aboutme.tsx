@@ -138,7 +138,7 @@ export default function Aboutme() {
               <div className="w-full min-w-0 space-y-4">
 
                 <p className="text-cyan-100 text-base sm:text-lg md:text-xl leading-relaxed break-words">
-                  I'm a final-year Information Technology undergraduate with
+                 I&apos;m a final-year Information Technology undergraduate with
                   hands-on real-world experience as a Business Analyst. My
                   experience includes requirements gathering, stakeholder
                   communication, business analysis, and translating business
@@ -146,7 +146,7 @@ export default function Aboutme() {
                 </p>
 
                 <p className="text-cyan-100 text-base sm:text-lg md:text-xl leading-relaxed break-words">
-                  I'm also developing my knowledge in cybersecurity, with an
+             I&apos;m also developing my knowledge in cybersecurity, with an
                   interest in information security and protecting digital
                   systems. Alongside this, I enjoy exploring UI/UX design and
                   web development, bringing together analytical thinking,

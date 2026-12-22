@@ -1,6 +1,6 @@
 
 "use client"
-
+import type { EmblaCarouselType } from "embla-carousel"
 import Image from "next/image"
 import { useCallback, useEffect, useState } from "react"
 import { motion } from "framer-motion"
@@ -73,11 +73,11 @@ const projects = [
 
 export default function Projects() {
   const [activeIndex, setActiveIndex] = useState(0)
-  const [carouselApi, setCarouselApi] = useState<any>(null)
+  const [carouselApi, setCarouselApi] = useState<EmblaCarouselType | null>(null)
 
-  const handleCarouselApi = useCallback((api: any) => {
-    setCarouselApi(api)
-  }, [])
+const handleCarouselApi = useCallback((api: EmblaCarouselType | undefined) => {
+  setCarouselApi(api ?? null)
+}, [])
 
   useEffect(() => {
     if (!carouselApi) return

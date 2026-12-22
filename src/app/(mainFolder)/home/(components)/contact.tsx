@@ -65,15 +65,14 @@ export default function Contact() {
       >
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-cyan-400/20 bg-cyan-400/5 text-cyan-300 text-xs tracking-wider uppercase mb-5">
           <Send size={14} />
-          Let's Connect
-        </div>
+Let&apos;s Connect        </div>
 
         <h2 className="text-3xl md:text-5xl font-bold text-white">
           Get in <span className="text-cyan-400">Touch</span>
         </h2>
 
         <p className="mt-4 text-gray-400 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-          Have a question or an opportunity? I'd love to hear from you.
+          Have a question or an opportunity? I&apos;d love to hear from you.
         </p>
 
         <div className="w-20 h-1 bg-gradient-to-r from-cyan-400 via-white to-yellow-400 rounded-full mx-auto mt-6" />

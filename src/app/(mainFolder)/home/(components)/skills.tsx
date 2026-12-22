@@ -1,6 +1,6 @@
 
 "use client"
-
+import type { EmblaCarouselType } from "embla-carousel"
 import {
   MessageCircle,
   Puzzle,
@@ -170,11 +170,11 @@ export default function SkillsSection() {
 
   // Soft skills carousel state
   const [activeSkillIndex, setActiveSkillIndex] = useState(0)
-  const [skillCarouselApi, setSkillCarouselApi] = useState<any>(null)
+ const [skillCarouselApi, setSkillCarouselApi] = useState<EmblaCarouselType | null>(null)
 
-  const handleSkillCarouselApi = useCallback((api: any) => {
-    setSkillCarouselApi(api)
-  }, [])
+const handleSkillCarouselApi = useCallback((api: EmblaCarouselType | undefined) => {
+  setSkillCarouselApi(api ?? null)
+}, [])
 
   useEffect(() => {
     if (!skillCarouselApi) return
@@ -193,11 +193,11 @@ export default function SkillsSection() {
 
   // Tech arsenal carousel state
   const [activeTechIndex, setActiveTechIndex] = useState(0)
-  const [techCarouselApi, setTechCarouselApi] = useState<any>(null)
+const [techCarouselApi, setTechCarouselApi] = useState<EmblaCarouselType | null>(null)
 
-  const handleTechCarouselApi = useCallback((api: any) => {
-    setTechCarouselApi(api)
-  }, [])
+const handleTechCarouselApi = useCallback((api: EmblaCarouselType | undefined) => {
+  setTechCarouselApi(api ?? null)
+}, [])
 
   useEffect(() => {
     if (!techCarouselApi) return

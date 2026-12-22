@@ -12,7 +12,6 @@ import {
 import {
   BriefcaseBusiness,
   CalendarDays,
-  ExternalLink,
   ChevronDown,
   CheckCircle2,
   Network,
