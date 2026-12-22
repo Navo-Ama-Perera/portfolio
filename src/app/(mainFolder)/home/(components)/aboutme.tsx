@@ -158,7 +158,7 @@ export default function Aboutme() {
 
               <div className="pt-3 flex flex-wrap gap-4">
                 <a
-                  href="/Amali Perera CV.zip"
+                  href="\Amali_Perera_CV_BA.pdf"
                   download
                   className="px-6 py-3 border-2 border-cyan-400 text-cyan-400 rounded-full font-medium hover:bg-cyan-400 hover:text-black transition duration-300"
                 >
